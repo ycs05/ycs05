@@ -1,16 +1,18 @@
-## Hi there 👋
+# ycs05
+呃其实这就是一个畜（1）生的一个 GitHub 账号而已，以及我真的很讨厌住校！！！！！！（我现在就是）
 
-<!--
-**ycs05/ycs05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B站链接已经放在了 GitHub 主页中，当然不排除你能看到我还是个 XXS 的时候的黑历史 :(
 
-Here are some ideas to get you started:
+Steam、I Wanna Maker 同名，Xbox：ycs05#3162
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+学业繁忙……也许要在 2032 年开始才会活跃起来（别问我这是何意味）
+
+说实话我也并不是很喜欢现在国内网络的风气，烂梗变得越来越多了，梗已经超出了它原来的意义了，现在动不动就是“那咋了”“受着呗”“917813”“67”……（最后一个还算是好）
+
+以及关于我被一个机器人账号关注了这件事……（这“人”是真的有点烦）
+
+暂时不玩 MCBE，MCJE 也不玩服务器。
+
+YT 已停止使用，不要问我为什么。（不止是因为黑历史）
+
+itch 也因为黑历史和网络原因停止使用。
