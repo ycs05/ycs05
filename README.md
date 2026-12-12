@@ -1,7 +1,7 @@
 # ycs05
-呃其实这就是一个畜（1）生的一个 GitHub 账号而已，以及我真的很讨厌住校！！！！！！（我现在就是）
+呃其实这就是一个畜（1）生的一个 GitHub 账号而已，以及我**真的很讨厌住校**！！！！！！（我现在就是）
 
-B站链接已经放在了 GitHub 主页中，当然不排除你能看到我还是个 XXS 的时候的黑历史 :(
+B站链接已经放在了 GitHub 主页中<s>，当然不排除你能看到我还是个 XXS 的时候的黑历史 :(</s>
 
 Steam、I Wanna Maker 同名，Xbox：ycs05#3162
 
@@ -16,3 +16,7 @@ Steam、I Wanna Maker 同名，Xbox：ycs05#3162
 YT 已停止使用，不要问我为什么。（不止是因为黑历史）
 
 itch 也因为黑历史和网络原因停止使用。
+
+<strong style="color: black;">owo</strong>
+
+↑ 不是这不能用 `style` 吗，这怎么一半<s>灵珠</s>未完成的 HTML 一半<s>魔丸</s> Markdown 啊……
