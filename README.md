@@ -23,4 +23,4 @@ itch 也因为黑历史和网络原因停止使用。
 
 住址（主页那个是开玩笑乱填的）：宇宙银河系太阳系地球亚洲中国大陆四川泸州（我真在 osu! 的聊天频道里这样说过），不能再透露下去了<s>否则老美的 NASA 就要来找我了</s>
 
-好东西，(点击查看)[https://www.bilibili.com/video/BV1GJ411x7h7/]
+好东西，[点击查看](https://www.bilibili.com/video/BV1GJ411x7h7/)
